@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pm-cli-tool"
+version = "0.1.0"
+description = "Simple Project Management CLI tool"
+authors = [ { name = "You" } ]
+dependencies = ["rich>=12.0.0", "python-dateutil>=2.8.0"]
